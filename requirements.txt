@@ -1,0 +1,8 @@
+torch>=2.2,<2.5
+numpy<2
+pandas>=2.0
+matplotlib>=3.7
+tqdm>=4.65
+rdkit>=2023.9.5
+streamlit>=1.32
+requests>=2.31

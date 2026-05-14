@@ -1,0 +1,29 @@
+{
+  "n_generated": 5000,
+  "validity": 0.8134,
+  "uniqueness": 0.9572166215883944,
+  "novelty": 0.6121243257128178,
+  "internal_diversity": 0.9311143550585206,
+  "n_valid": 4067,
+  "n_unique_valid": 3893,
+  "mean_qed_generated": 0.4602516906687726,
+  "mean_logp_generated": 0.2546055962626015,
+  "mean_mw_generated": 114.36415539709859,
+  "mean_qed_train": 0.4595607893170304,
+  "mean_logp_train": 0.28142466800000004,
+  "mean_mw_train": 115.78103159999999,
+  "sample_valid": [
+    "[NH-][CH+]O[C@H]1C[C@H]2O[C@H]12",
+    "O=Cc1[nH]cnc1O",
+    "CC1(C)OCC12CC2",
+    "CC(C)n1cccc1O",
+    "CC[C@@]1(C)CCCO1",
+    "CC#CC1(O)CCC1",
+    "C#C[C@H]1[NH2+][CH+]OC12CC2",
+    "C#C[C@]1(CO)C[C@@H]1C",
+    "N#CCC(C=O)C=O",
+    "N#C[C@H]1[C@H]2CC(=O)[C@@H]12",
+    "COC[C@H]1[C@H]2C[N@@H+]1C2",
+    "COC/C(CC=O)=N\\O"
+  ]
+}
